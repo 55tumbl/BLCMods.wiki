@@ -53,10 +53,9 @@ In short: it works, but I haven't explored all the limitations and possible issu
 
 **`UserData.ReTriggerDelay`** This sets a cooldown on the trigger of the sequence. For example, Salvador's skill *Get Some* activates a behavior sequence when damaging an enemy, but it can only occur once every 3 seconds (`ReTriggerDelay` of 3.00). 
 
-**`OutputVariables`** links to one or more entries in `ConsolidatedVariableLinkData` (e.g. the Vault Hunter that did the damage, the enemy that got damaged, the amount of damage inflicted,..).
+**`UserData.FilterObject`** Don't know what this does.
 
-**`OutputLinks`** links to one or more entries in `ConsolidatedOutputLinkData`, i.e. the first events to be triggered by this `EventData2`.
+**`OutputVariables`** links to one or more entries in `ConsolidatedVariableLinkData`. These variables come as output of the event that triggers the BPD sequence, and are often used within the BPD. They can be unlinked, but it's unclear whether there is a possibility to add something there.
 
-Some things that are possible and potentially useful:
-* Modify the `OutputLinks`, to connect to a different (series) of events, or bypass a conditional event. 
-* Modify the ReTriggerDelay
+**`OutputLinks`** links to one or more entries in `ConsolidatedOutputLinkData`, i.e. the first events to be triggered by this `EventData2`. This can be modified at will.
+
