@@ -55,7 +55,7 @@ In short: it works, but I haven't explored all the limitations and possible issu
 
 **`UserData.FilterObject`** Don't know what this does.
 
-**`OutputVariables`** links to one or more entries in `ConsolidatedVariableLinkData`. These variables come as output of the event that triggers the BPD sequence, and are often used within the BPD. They can be unlinked, but it's unclear whether there is a possibility to add something there.
+**`OutputVariables`** links to one or more entries in `ConsolidatedVariableLinkData`. These variables come as output of the event that triggers the BPD sequence (typically, context variables: the vault hunter that triggered the skill, the enemy that got damaged, etc), and are often used within the BPD. They can be unlinked, but it's unclear whether there is a possibility to add something there.
 
 **`OutputLinks`** links to one or more entries in `ConsolidatedOutputLinkData`, i.e. the first events to be triggered by this `EventData2`. This can be modified at will.
 
