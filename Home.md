@@ -47,13 +47,13 @@ In short: it works, but I haven't explored all the limitations and possible issu
 
 **`UserData.bEnabled`** This is probably just an easy way to deactivate the behavior branch by just setting it to `False`. Not very interesting in practice.
 
-**`UserData.bReplicate`** Not sure what this does.
+**`UserData.bReplicate`** (?)
 
 **`UserData.MaxTriggerCount`** This sets a limit on the number of times that the behavior branch can be triggered (per instance of the objet that uses the BPD). It is rarely used in skills, but quite often in story progression (many story events can happen only once).
 
 **`UserData.ReTriggerDelay`** This sets a cooldown on the trigger of the sequence. For example, Salvador's skill *Get Some* activates a behavior sequence when damaging an enemy, but it can only occur once every 3 seconds (`ReTriggerDelay` of 3.00). 
 
-**`UserData.FilterObject`** Don't know what this does.
+**`UserData.FilterObject`** (?)
 
 **`OutputVariables`** links to one or more entries in `ConsolidatedVariableLinkData`. These variables come as output of the event that triggers the BPD sequence (typically, context variables: the vault hunter that triggered the skill, the enemy that got damaged, etc), and are often used within the BPD. They can be unlinked, but it's unclear whether there is a possibility to add something there.
 
